@@ -70,7 +70,7 @@ export const projects: Project[] = [
       "Sitio web para Paula Guerra Chamorro, enfocado en arte en cerámica y mosaicos, identidad visual y experiencia digital moderna para una marca artística internacional.",
     result:
       "Según Paula, el sitio transmite la identidad de su marca y clientes internacionales llegan directamente por la web.",
-    tags: ["WordPress", "Diseño Web", "Branding"],
+    tags: ["Next.js", "Diseño Web", "Branding"],
     category: "Branding & Web",
     image: "/images/paulaguerra.png",
     borderColor: "border-orange-500/20 hover:border-orange-500/40",
@@ -79,7 +79,7 @@ export const projects: Project[] = [
     slug: "paula-guerra",
     heroLabel: "Web y marca",
     heroLine: "Sitio de arte en cerámica y mosaicos.",
-    heroTags: ["WordPress", "Diseño Web", "Branding"],
+    heroTags: ["Next.js", "Diseño Web", "Branding"],
   },
   {
     title: "ALC Studio Home",

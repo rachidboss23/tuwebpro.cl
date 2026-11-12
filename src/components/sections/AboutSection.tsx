@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { Github, Linkedin, Mail, MessageSquare } from "lucide-react";
 import Image from "next/image";
 import { siteConfig } from "@/lib/siteConfig";
+import { projects } from "@/lib/projects";
 import { MobileCollapse } from "@/components/ui/mobile-collapse";
 
 const stack = [
@@ -21,10 +22,7 @@ const specialties = [
   "SaaS & Productos",
 ];
 
-const stats = [
-  "Santiago, Chile",
-  "100% Remoto",
-];
+const stats = ["Santiago, Chile"];
 
 function ProfilePhoto() {
   const [failed, setFailed] = useState(false);
@@ -134,7 +132,9 @@ export default function AboutSection() {
             Desarrollador Full Stack especializado en JavaScript, React y Node.js.
             Construyo los sistemas que ofrezco en TuWebPro: desde la arquitectura
             hasta el deploy. Sin intermediarios: hablas conmigo desde la primera
-            conversación hasta el soporte posterior al lanzamiento.
+            conversación hasta el soporte posterior al lanzamiento. He construido{" "}
+            {projects.length} proyectos reales que hoy están en producción. También
+            manejo WordPress y WooCommerce si un proyecto lo requiere.
           </p>
 
           {/* Stats */}

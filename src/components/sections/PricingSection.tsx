@@ -26,8 +26,9 @@ const plans = [
       "Sitio web de 1 a 3 páginas para presentar tu negocio y tus servicios",
       "Tu logo, tus colores y los textos que tú me entregas",
       "Diseño limpio y responsivo",
-      "Formulario de contacto",
-      "Dominio + publicación en producción",
+      "Formulario de contacto y botón de WhatsApp",
+      "SEO básico para aparecer en Google",
+      "Dominio .cl y hosting por el primer año + publicación en producción",
       "SSL incluido",
       "1 semana de soporte post-lanzamiento",
     ],
@@ -37,7 +38,7 @@ const plans = [
   {
     name: "Landing Page",
     result: "Una página diseñada para que te contacten",
-    price: "$290.000",
+    price: "$250.000",
     currency: "CLP",
     idealFor: "Profesionales y emprendedores",
     time: "3–5 días hábiles",
@@ -48,10 +49,11 @@ const plans = [
     badge: "",
     features: [
       "1 página diseñada a medida para conseguir contactos",
+      "Estructura y textos pensados para convertir visitas en consultas (te ayudo a ordenar y redactar el mensaje principal)",
       "Diseño moderno y responsivo",
       "Formulario de contacto + botón de WhatsApp",
       "SEO básico para aparecer en Google",
-      "SSL + publicación en producción",
+      "Dominio .cl y hosting por el primer año + SSL + publicación en producción",
       "2 semanas de soporte post-lanzamiento",
     ],
     ctaLabel: "Cotizar este plan",
@@ -76,6 +78,7 @@ const plans = [
       "Integración WhatsApp + Google Maps",
       "Panel para editar tu contenido",
       "SEO optimizado",
+      "Dominio .cl y hosting por el primer año",
       "1 mes de soporte",
     ],
     ctaLabel: "Cotizar este plan",
@@ -115,12 +118,12 @@ const plans = [
     gradient: "",
     badge: "",
     features: [
-      "Plataforma web completa a medida",
-      "Autenticación y roles de usuario",
+      "Plataforma web a medida para un proceso central de tu negocio (hasta 3 módulos principales)",
+      "Autenticación y hasta 2 roles de usuario",
       "Base de datos + API propia",
-      "Integraciones con servicios externos",
+      "1 integración con un servicio externo",
       "Automatizaciones con IA (opcional)",
-      "3 meses de soporte y mantenimiento",
+      "1 mes de soporte post-lanzamiento; después, mantención mensual opcional",
       "El código es tuyo una vez pagado el proyecto",
     ],
     ctaLabel: "Cotizar proyecto",
@@ -273,7 +276,7 @@ export default function PricingSection() {
             y armo una propuesta a medida sin costo.
           </p>
           <p className="text-sm leading-relaxed text-white/70">
-            Precios en CLP. Emito boleta de honorarios; los valores no llevan IVA adicional. Automatización y sistemas se cotizan según alcance: el precio depende de cuántas herramientas se conectan, cuántas personas lo usan y cuánto cambia tu forma de trabajar hoy. Antes de empezar recibes una propuesta con alcance y precio claros.
+            Precios en CLP. Emito boleta de honorarios; los valores no llevan IVA adicional. Automatización y sistemas se cotizan según alcance: el precio depende de cuántas herramientas se conectan, cuántas personas lo usan y cuánto cambia tu forma de trabajar hoy. Antes de empezar recibes una propuesta con alcance y precio claros. Módulos, roles de usuario o integraciones adicionales en sistemas se cotizan aparte. Desde el segundo año, la renovación anual de dominio y hosting de sitios web cuesta $50.000 e incluye renovar el dominio, mantener el sitio publicado y revisar que siga funcionando.
           </p>
         </div>
       </div>

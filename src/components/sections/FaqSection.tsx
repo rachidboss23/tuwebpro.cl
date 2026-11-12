@@ -6,7 +6,7 @@ import { ChevronDown } from "lucide-react";
 const faqs = [
   {
     q: "¿Cuánto cuesta una página web?",
-    a: "La Web Básica (1 a 3 páginas) parte en $150.000 CLP. La Landing Page cuesta $290.000 y la Web Profesional $590.000. Los sistemas a medida parten desde $2.500.000 y las automatizaciones se cotizan según alcance.",
+    a: "La Web Básica (1 a 3 páginas) cuesta $150.000 CLP. La Landing Page cuesta $250.000 y la Web Profesional $590.000. Los sistemas a medida parten desde $2.500.000 y las automatizaciones se cotizan según alcance.",
   },
   {
     q: "¿Los precios llevan IVA?",
@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "¿Cuál es la diferencia entre Web Básica y Landing Page?",
-    a: "La Web Básica es un sitio de 1 a 3 páginas sobre una base probada, con tu logo, tus colores y los textos que tú me entregas. La Landing Page es una sola página diseñada a medida para conseguir contactos: te ayudo a ordenar el mensaje y a redactar los textos, e incluye SEO básico y medición de visitas.",
+    a: "La Web Básica presenta tu negocio en 1 a 3 páginas con tus textos. La Landing Page es una sola página diseñada a medida y con textos pensados para conseguir contactos.",
   },
   {
     q: "¿Qué necesito entregarte?",
@@ -30,11 +30,11 @@ const faqs = [
   },
   {
     q: "¿Qué soporte incluyen los planes?",
-    a: "Web Básica: 1 semana. Landing Page: 2 semanas. Web Profesional: 1 mes. Sistema / SaaS: 3 meses de soporte y mantenimiento.",
+    a: "Web Básica: 1 semana. Landing Page: 2 semanas. Web Profesional: 1 mes. Sistema / SaaS: 1 mes de soporte; luego, mantención mensual opcional.",
   },
   {
     q: "¿Qué pasa con el dominio, el hosting y la mantención?",
-    a: "El dominio se registra a tu nombre y la publicación del sitio está incluida en cada plan. Si tu proyecto necesita un servicio externo con costo propio, lo conversamos antes de empezar. Pasado el soporte incluido, puedes contratar mantención mensual, que se cotiza según el proyecto.",
+    a: "El primer año de dominio .cl y hosting está incluido en los planes web. Desde el segundo año, la renovación de dominio y hosting cuesta $50.000 al año e incluye mantener el sitio publicado y revisar que siga funcionando.",
   },
   {
     q: "¿El código del proyecto es mío?",
