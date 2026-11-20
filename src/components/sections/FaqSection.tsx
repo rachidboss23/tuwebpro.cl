@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "¿Cuál es la diferencia entre Web Básica y Landing Page?",
-    a: "La Web Básica presenta tu negocio en 1 a 3 páginas con tus textos. La Landing Page es una sola página diseñada a medida y con textos pensados para conseguir contactos.",
+    a: "La diferencia no es el número de páginas, sino el objetivo: la Web Básica presenta tu negocio con tus textos y la Landing es una sola página con el mensaje y la estructura trabajados para generar contactos.",
   },
   {
     q: "¿Qué necesito entregarte?",

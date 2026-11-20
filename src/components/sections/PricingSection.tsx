@@ -12,10 +12,10 @@ const WHATSAPP_BASE =
 const plans = [
   {
     name: "Web Básica",
-    result: "Tu primera presencia profesional online",
+    result: "Tu negocio presentado con orden",
     price: "$150.000",
     currency: "CLP",
-    idealFor: "Emprendedores que recién comienzan",
+    idealFor: "Negocios que ya tienen sus textos y fotos y necesitan presentar sus servicios",
     time: "2–3 días hábiles",
     popular: false,
     color: "emerald",
@@ -23,9 +23,10 @@ const plans = [
     gradient: "",
     badge: "Para partir",
     features: [
-      "Sitio web de 1 a 3 páginas para presentar tu negocio y tus servicios",
-      "Tu logo, tus colores y los textos que tú me entregas",
-      "Diseño limpio y responsivo",
+      "Hasta 3 páginas (por ejemplo, inicio, servicios y contacto)",
+      "Tus textos y fotos tal como los entregas",
+      "Diseño limpio y cuidado, con tu logo y colores; responsivo",
+      "No incluye redacción ni estrategia de venta",
       "Formulario de contacto y botón de WhatsApp",
       "SEO básico para aparecer en Google",
       "Dominio .cl y hosting por el primer año + publicación en producción",
@@ -37,10 +38,10 @@ const plans = [
   },
   {
     name: "Landing Page",
-    result: "Una página diseñada para que te contacten",
+    result: "Una página pensada para conseguir clientes",
     price: "$250.000",
     currency: "CLP",
-    idealFor: "Profesionales y emprendedores",
+    idealFor: "Promocionar un servicio o una campaña concreta",
     time: "3–5 días hábiles",
     popular: false,
     color: "blue",
@@ -48,13 +49,14 @@ const plans = [
     gradient: "",
     badge: "",
     features: [
-      "1 página diseñada a medida para conseguir contactos",
-      "Estructura y textos pensados para convertir visitas en consultas (te ayudo a ordenar y redactar el mensaje principal)",
+      "Una página con estructura de venta: propuesta de valor, beneficios, preguntas frecuentes y llamado a la acción",
+      "Te ayudo a ordenar y redactar el mensaje",
+      "Diseño enfocado en una sola acción: que te contacten",
       "Diseño moderno y responsivo",
       "Formulario de contacto + botón de WhatsApp",
       "SEO básico para aparecer en Google",
       "Dominio .cl y hosting por el primer año + SSL + publicación en producción",
-      "2 semanas de soporte post-lanzamiento",
+      "2 semanas de soporte y ajustes después de publicar",
     ],
     ctaLabel: "Cotizar este plan",
     ctaMessage: "Hola Rachid, me interesa el plan Landing Page",
@@ -253,6 +255,9 @@ export default function PricingSection() {
         </div>
 
         <div className="mt-8 space-y-3 text-center sm:mt-10">
+          <p className="text-sm leading-relaxed text-white/80">
+            ¿Básica o Landing? Si quieres mostrar tu negocio completo con tus propios textos, la Web Básica. Si quieres que una sola página te traiga consultas de un servicio, la Landing: yo te ayudo con el mensaje.
+          </p>
           <p className="text-sm leading-relaxed text-white/80">
             ¿No sabes cuál elegir?{" "}
             <a
