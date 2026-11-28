@@ -4,7 +4,8 @@ import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 import { siteConfig } from "@/lib/siteConfig";
 
-const LAST_UPDATED = "5 de noviembre de 2026";
+const LAST_UPDATED = "12 de noviembre de 2026";
+const POLICY_VERSION = "1.1";
 const contactEmail = siteConfig.email.replace(/^mailto:/, "");
 const whatsappNumber = new URL(siteConfig.socialLinks.whatsapp)
   .pathname.slice(1)
@@ -60,7 +61,7 @@ export default function PrivacyPolicyPage() {
   return (
     <>
       <Navbar homePath="/" />
-      <main className="min-h-screen bg-[#090909] px-4 pb-20 pt-24 text-white sm:px-6 sm:pt-28 lg:px-8">
+      <main id="contenido" className="min-h-screen bg-[#090909] px-4 pb-20 pt-24 text-white sm:px-6 sm:pt-28 lg:px-8">
         <article className="mx-auto max-w-3xl text-base leading-[1.7] text-white/90 sm:text-lg">
           <Link
             href="/"
@@ -77,15 +78,16 @@ export default function PrivacyPolicyPage() {
             <p className="mt-3 text-sm text-white/75">
               Última actualización: {LAST_UPDATED}
             </p>
+            <p className="text-sm text-white/75">Versión: {POLICY_VERSION}</p>
           </header>
 
           <p className="mb-8">
             En esta página te explico, de forma simple, qué datos personales
             recojo cuando usas tuwebpro.cl, para qué los uso, con quién los
             comparto, cuánto tiempo los guardo y cómo puedes ejercer tus
-            derechos. Esta política se rige por la Ley N° 19.628 sobre
-            protección de la vida privada, modificada por la Ley N° 21.719
-            sobre protección de los datos personales.
+            derechos. Esta política se rige por la legislación chilena sobre
+            protección de datos personales (Ley 19.628 y sus modificaciones,
+            incluida la Ley 21.719 desde su entrada en vigencia).
           </p>
 
           <nav
@@ -100,7 +102,7 @@ export default function PrivacyPolicyPage() {
                 <li key={section}>
                   <a
                     href={`#seccion-${index + 1}`}
-                    className="text-sm text-blue-200 underline-offset-4 hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300"
+                    className="touch-target-44 text-sm text-blue-200 underline-offset-4 hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300"
                   >
                     {index + 1}. {section}
                   </a>
@@ -119,7 +121,7 @@ export default function PrivacyPolicyPage() {
                 Boss Ibarra, quien opera la marca TuWebPro (tuwebpro.cl), con
                 domicilio en Santiago, Chile. Para cualquier tema de privacidad
                 puedes escribirme a{" "}
-                <a className="break-all text-blue-200 underline" href={siteConfig.email}>
+                <a className="touch-target-44 break-all text-blue-200 underline" href={siteConfig.email}>
                   {contactEmail}
                 </a>
                 .
@@ -209,10 +211,11 @@ export default function PrivacyPolicyPage() {
                         Datos técnicos de navegación
                       </th>
                       <td className="p-4">
-                        Datos técnicos que registra el hosting, como dirección
-                        IP, navegador y fecha y hora de visita; estadísticas de
-                        visitas con Vercel Analytics, como páginas vistas,
-                        país aproximado, navegador y dispositivo.
+                        Datos técnicos de navegación procesados por el hosting
+                        y estadísticas de visita mediante Vercel Analytics. La
+                        analítica registra el evento anónimo{" "}
+                        <code>review_click</code> cuando haces clic en “Dejar
+                        reseña en Google”.
                       </td>
                       <td className="p-4">
                         Para: que el sitio funcione, mantenerlo seguro y
@@ -253,15 +256,10 @@ export default function PrivacyPolicyPage() {
                 5. Con quién comparto tus datos
               </h2>
               <p>
-                Para operar el sitio uso proveedores que tratan datos por mi
-                cuenta y siguiendo mis instrucciones: Vercel (hosting del sitio
-                y estadísticas de visitas) y Web3Forms (recibe los mensajes que
-                envías por el formulario y los reenvía a mi correo; puede
-                conservar una copia durante 7 días). Estos proveedores pueden
-                tratar datos fuera de Chile, por ejemplo en Estados Unidos,
-                por lo que tus datos pueden transferirse a otros países. Elijo
-                proveedores reconocidos que aplican medidas de seguridad
-                adecuadas.
+                Para operar el sitio uso estos proveedores: Vercel (hosting y
+                analítica), Cloudflare (DNS y red de entrega de contenido,
+                delante del sitio) y Web3Forms (procesa el envío del
+                formulario).
               </p>
               <p className="mt-4">
                 Si usas el botón de WhatsApp, esa conversación también se rige
@@ -334,7 +332,7 @@ export default function PrivacyPolicyPage() {
               </ul>
               <p className="mt-4">
                 Cómo ejercerlos: escríbeme a{" "}
-                <a className="break-all text-blue-200 underline" href={siteConfig.email}>
+                <a className="touch-target-44 break-all text-blue-200 underline" href={siteConfig.email}>
                   {contactEmail}
                 </a>{" "}
                 con el asunto «Datos personales», indicando tu nombre, el
@@ -406,7 +404,7 @@ export default function PrivacyPolicyPage() {
               </h2>
               <p>
                 Rachid Boss Ibarra · TuWebPro. Email:{" "}
-                <a className="break-all text-blue-200 underline" href={siteConfig.email}>
+                <a className="touch-target-44 break-all text-blue-200 underline" href={siteConfig.email}>
                   {contactEmail}
                 </a>
                 . WhatsApp:{" "}

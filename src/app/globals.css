@@ -51,6 +51,16 @@ section[id] {
   outline-offset: 3px;
 }
 
+.touch-target-44 {
+  position: relative;
+}
+
+.touch-target-44::after {
+  content: "";
+  position: absolute;
+  inset: -14px -4px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

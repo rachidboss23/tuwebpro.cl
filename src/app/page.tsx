@@ -14,7 +14,7 @@ import FaqSection from "@/components/sections/FaqSection";
 
 export default function Home() {
   return (
-    <main className="relative bg-[#090909] min-h-screen">
+    <main id="contenido" className="relative bg-[#090909] min-h-screen">
       <Navbar />
       <HeroSection />
       <ProblemsSection />

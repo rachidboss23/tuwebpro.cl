@@ -166,7 +166,7 @@ export default function HeroSection() {
                   className="group w-full max-w-full whitespace-normal px-4 text-center leading-snug sm:w-auto sm:whitespace-nowrap sm:px-6"
                 >
                   <a href="#contacto">
-                    Cuéntame qué necesitas resolver
+                    Pide tu diagnóstico gratis
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </a>
                 </Button>

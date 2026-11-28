@@ -262,7 +262,7 @@ export default function PricingSection() {
             ¿No sabes cuál elegir?{" "}
             <a
               href="#contacto"
-              className="font-semibold text-cyan-200 underline underline-offset-4 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
+              className="touch-target-44 font-semibold text-cyan-200 underline underline-offset-4 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
             >
               Cuéntame tu caso
             </a>{" "}
@@ -274,7 +274,7 @@ export default function PricingSection() {
               href={WHATSAPP_BASE}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-semibold text-cyan-200 underline underline-offset-4 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
+              className="touch-target-44 font-semibold text-cyan-200 underline underline-offset-4 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
             >
               Escríbeme
             </a>{" "}

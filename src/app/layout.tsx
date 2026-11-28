@@ -1,5 +1,6 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { MotionConfig } from "framer-motion";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { Analytics } from "@vercel/analytics/react";
 import { siteConfig } from "@/lib/siteConfig";
@@ -84,25 +85,37 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  themeColor: "#090909",
+};
+
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="es" className="dark">
+    <html lang="es-CL" className="dark">
       <head>
         <meta name="geo.region" content="CL-RM" />
         <meta name="geo.placename" content="Santiago, Chile" />
       </head>
       <body className="antialiased">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: structuredDataJson }}
-        />
-        {children}
-        <WhatsAppButton />
-        <Analytics />
+        <MotionConfig reducedMotion="user">
+          <a
+            href="#contenido"
+            className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10001] focus:rounded-lg focus:bg-[#090909] focus:px-4 focus:py-3 focus:text-white focus:underline focus:outline-none focus:ring-2 focus:ring-blue-300"
+          >
+            Saltar al contenido
+          </a>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: structuredDataJson }}
+          />
+          {children}
+          <WhatsAppButton />
+          <Analytics />
+        </MotionConfig>
       </body>
     </html>
   );

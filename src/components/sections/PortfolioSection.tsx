@@ -272,7 +272,7 @@ export default function PortfolioSection() {
                       asChild
                       variant="outline"
                       size="sm"
-                      className="mt-4 w-fit md:mt-6"
+                      className="touch-target-44 mt-4 w-fit md:mt-6"
                     >
                       <a
                         href={project.url}

@@ -107,7 +107,7 @@ export default function ProblemsSection() {
               </p>
               <Button asChild size="lg" variant="glow">
                 <a href="#contacto">
-                  Cuéntame qué necesitas resolver
+                  Pide tu diagnóstico gratis
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </a>
               </Button>
@@ -175,7 +175,7 @@ export default function ProblemsSection() {
                       <span>{current.benefit}</span>
                     </p>
                   </div>
-                  <Button asChild variant="glow" size="sm" className="mt-3 w-full md:w-auto">
+                  <Button asChild variant="glow" size="sm" className="touch-target-44 mt-3 w-full md:w-auto">
                     <a href="#contacto">Cuéntame tu caso</a>
                   </Button>
                 </div>
@@ -214,7 +214,7 @@ export default function ProblemsSection() {
           </p>
           <Button asChild size="lg" variant="glow">
             <a href="#contacto">
-              Cuéntame qué necesitas resolver
+              Pide tu diagnóstico gratis
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </Button>

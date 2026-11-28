@@ -1,9 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Send } from "lucide-react";
 import { siteConfig } from "@/lib/siteConfig";
+import { LEAD_INTERESTS, LEAD_SOURCES } from "@/lib/leadOptions";
 
 type Status = "idle" | "sending" | "success" | "error";
 
@@ -12,12 +13,50 @@ const inputClassName =
 
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
+  const [utmSource, setUtmSource] = useState("");
+  const [utmMedium, setUtmMedium] = useState("");
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    setUtmSource(params.get("utm_source") ?? "");
+    setUtmMedium(params.get("utm_medium") ?? "");
+  }, []);
 
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const form = event.currentTarget;
     setStatus("sending");
     const formData = new FormData(form);
+
+    const getFormValue = (name: string) => {
+      const value = formData.get(name);
+      return typeof value === "string" ? value : "";
+    };
+
+    try {
+      const response = await fetch("/api/leads", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          nombre: getFormValue("name"),
+          email: getFormValue("email"),
+          whatsapp: getFormValue("phone"),
+          interes: getFormValue("service"),
+          mensaje: getFormValue("message"),
+          fuente: getFormValue("fuente"),
+          utm_source: getFormValue("utm_source"),
+          utm_medium: getFormValue("utm_medium"),
+          botcheck: getFormValue("botcheck"),
+        }),
+      });
+
+      if (!response.ok) {
+        console.error("No se pudo guardar el lead:", response.status);
+      }
+    } catch (error) {
+      console.error("No se pudo conectar con el registro de leads:", error);
+    }
+
     formData.append("access_key", "10748499-4eab-455f-868c-2e9b029018a2");
     formData.append("subject", "Nuevo mensaje desde tuwebpro.cl");
     formData.append("from_name", "TuWebPro Formulario");
@@ -151,23 +190,45 @@ export default function ContactForm() {
               <option value="" disabled className="bg-white text-black">
                 Selecciona una opción
               </option>
-              <option className="bg-white text-black">
-                Ordenar mis clientes y seguimientos
-              </option>
-              <option className="bg-white text-black">
-                Automatizar tareas repetitivas
-              </option>
-              <option className="bg-white text-black">
-                Sitio web o landing
-              </option>
-              <option className="bg-white text-black">
-                Sistema o app a medida
-              </option>
-              <option className="bg-white text-black">
-                No estoy seguro, necesito orientación
-              </option>
+              {LEAD_INTERESTS.map((interest) => (
+                <option
+                  key={interest}
+                  value={interest}
+                  className="bg-white text-black"
+                >
+                  {interest}
+                </option>
+              ))}
             </select>
           </div>
+
+          <div className="flex flex-col gap-2">
+            <label htmlFor="fuente" className="text-sm font-medium text-white/90">
+              ¿Cómo nos conociste?
+            </label>
+            <select
+              id="fuente"
+              name="fuente"
+              defaultValue=""
+              className={`${inputClassName} [color-scheme:dark]`}
+            >
+              <option value="" className="bg-white text-black">
+                Selecciona una opción
+              </option>
+              {LEAD_SOURCES.map((source) => (
+                <option
+                  key={source}
+                  value={source}
+                  className="bg-white text-black"
+                >
+                  {source}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <input type="hidden" name="utm_source" value={utmSource} />
+          <input type="hidden" name="utm_medium" value={utmMedium} />
 
           <div className="flex flex-col gap-2">
             <label htmlFor="message" className="text-sm font-medium text-white/90">
@@ -199,7 +260,7 @@ export default function ContactForm() {
               href="/politica-de-privacidad"
               target="_blank"
               rel="noopener noreferrer"
-              className="underline underline-offset-2 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300"
+              className="touch-target-44 underline underline-offset-2 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300"
             >
               Política de privacidad
             </a>
@@ -212,7 +273,7 @@ export default function ContactForm() {
               href={siteConfig.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-semibold text-emerald-200 underline underline-offset-4 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300"
+              className="touch-target-44 font-semibold text-emerald-200 underline underline-offset-4 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300"
             >
               Escríbeme directo
             </a>
@@ -241,7 +302,7 @@ export default function ContactForm() {
                 href="https://wa.me/56987257444"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="underline underline-offset-2 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-200"
+                className="touch-target-44 underline underline-offset-2 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-200"
               >
                 Escríbeme por WhatsApp.
               </a>
