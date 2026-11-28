@@ -16,7 +16,7 @@ const plans = [
     price: "$150.000",
     currency: "CLP",
     idealFor: "Negocios que ya tienen sus textos y fotos y necesitan presentar sus servicios",
-    time: "2–3 días hábiles",
+    time: "2–3 días hábiles desde que recibo tus textos y fotos",
     popular: false,
     color: "emerald",
     border: "border-white/[0.10] hover:border-emerald-400/50",
@@ -31,6 +31,7 @@ const plans = [
       "SEO básico para aparecer en Google",
       "Dominio .cl y hosting por el primer año + publicación en producción",
       "SSL incluido",
+      "1 ronda de ajustes durante el desarrollo",
       "1 semana de soporte post-lanzamiento",
     ],
     ctaLabel: "Cotizar este plan",
@@ -42,7 +43,7 @@ const plans = [
     price: "$250.000",
     currency: "CLP",
     idealFor: "Promocionar un servicio o una campaña concreta",
-    time: "3–5 días hábiles",
+    time: "3–5 días hábiles desde que recibo tus textos y fotos",
     popular: false,
     color: "blue",
     border: "border-white/[0.10] hover:border-blue-400/50",
@@ -56,6 +57,7 @@ const plans = [
       "Formulario de contacto + botón de WhatsApp",
       "SEO básico para aparecer en Google",
       "Dominio .cl y hosting por el primer año + SSL + publicación en producción",
+      "2 rondas de ajustes durante el desarrollo",
       "2 semanas de soporte y ajustes después de publicar",
     ],
     ctaLabel: "Cotizar este plan",
@@ -67,20 +69,21 @@ const plans = [
     price: "$590.000",
     currency: "CLP",
     idealFor: "Empresas y negocios establecidos",
-    time: "1–2 semanas",
+    time: "1–2 semanas desde que recibo tus textos y fotos",
     popular: true,
     color: "violet",
     border: "border-violet-400/50 hover:border-violet-300/70",
     gradient: "bg-gradient-to-b from-violet-500/[0.10] to-transparent",
-    badge: "MÁS POPULAR",
+    badge: "RECOMENDADO",
     features: [
       "Hasta 6 páginas a medida",
-      "Blog o sección de noticias",
+      "Sección de blog lista, con 1 entrada publicada",
       "Formularios avanzados",
       "Integración WhatsApp + Google Maps",
-      "Panel para editar tu contenido",
-      "SEO optimizado",
+      "SEO optimizado: títulos y descripciones por página, sitemap, Google Search Console y datos estructurados de negocio local",
       "Dominio .cl y hosting por el primer año",
+      "SSL incluido y publicación en producción",
+      "3 rondas de ajustes durante el desarrollo",
       "1 mes de soporte",
     ],
     ctaLabel: "Cotizar este plan",
@@ -158,7 +161,7 @@ export default function PricingSection() {
             <span className="gradient-text">solución a tu medida</span>
           </h2>
           <p className="mx-auto max-w-lg text-base text-white/75 sm:text-lg">
-            Precios en pesos chilenos. Sin sorpresas ni letra chica.
+            Precios en pesos chilenos, con lo que incluye cada plan detallado abajo.
           </p>
         </motion.header>
 
@@ -280,8 +283,19 @@ export default function PricingSection() {
             </a>{" "}
             y armo una propuesta a medida sin costo.
           </p>
+          <p className="text-sm leading-relaxed text-white/80">
+            ¿Necesitas una tienda online? Se cotiza según alcance: productos, medios de pago y envíos.{" "}
+            <a
+              href={getWhatsAppUrl("Hola Rachid, quiero cotizar una tienda online")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="touch-target-44 font-semibold text-cyan-200 underline underline-offset-4 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
+            >
+              Cotizar mi tienda
+            </a>
+          </p>
           <p className="text-sm leading-relaxed text-white/70">
-            Precios en CLP. Emito boleta de honorarios; los valores no llevan IVA adicional. Automatización y sistemas se cotizan según alcance: el precio depende de cuántas herramientas se conectan, cuántas personas lo usan y cuánto cambia tu forma de trabajar hoy. Antes de empezar recibes una propuesta con alcance y precio claros. Módulos, roles de usuario o integraciones adicionales en sistemas se cotizan aparte. Desde el segundo año, la renovación anual de dominio y hosting de sitios web cuesta $50.000 e incluye renovar el dominio, mantener el sitio publicado y revisar que siga funcionando.
+            Precios en CLP. Emito boleta de honorarios; los valores no llevan IVA adicional. Automatización y sistemas se cotizan según alcance: el precio depende de cuántas herramientas se conectan, cuántas personas lo usan y cuánto cambia tu forma de trabajar hoy. Antes de empezar recibes una propuesta con alcance y precio claros. Módulos, roles de usuario o integraciones adicionales en sistemas se cotizan aparte. Desde el segundo año, la renovación anual de dominio y hosting de sitios web cuesta $50.000 e incluye renovar el dominio, mantener el sitio publicado y revisar que siga funcionando. El hosting de las tiendas online se cotiza aparte.
           </p>
         </div>
       </div>

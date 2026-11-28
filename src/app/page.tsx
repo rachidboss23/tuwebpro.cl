@@ -11,6 +11,7 @@ import ContactForm from "@/components/sections/ContactForm";
 import ProblemsSection from "@/components/sections/ProblemsSection";
 import UseCasesSection from "@/components/sections/UseCasesSection";
 import FaqSection from "@/components/sections/FaqSection";
+import GuidesSection from "@/components/sections/GuidesSection";
 
 export default function Home() {
   return (
@@ -26,6 +27,7 @@ export default function Home() {
       <ProcessSection />
       <AboutSection />
       <FaqSection />
+      <GuidesSection />
       <ContactForm />
       <Footer />
     </main>

@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     default: "Desarrollo web y software a medida para pymes | TuWebPro",
     template: "%s | TuWebPro",
   },
-  description: `Desarrollo web en Santiago y software a medida para pymes. Automatización y sistemas de gestión. ${siteConfig.projectsInProduction} proyectos lanzados.`,
+  description: `Páginas web desde $150.000, landing pages y software a medida para pymes en Chile. Dominio y hosting el primer año incluidos. ${siteConfig.projectsInProduction} proyectos lanzados.`,
   authors: [{ name: "Rachid Boss Ibarra", url: "https://www.tuwebpro.cl" }],
   creator: "TuWebPro",
   publisher: "TuWebPro",

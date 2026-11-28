@@ -104,6 +104,12 @@ export default function Footer({ homePath = "" }: { homePath?: "" | "/" }) {
           </p>
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-6">
             <a
+              href="/blog"
+              className="min-h-11 inline-flex items-center text-xs text-white/75 underline-offset-4 hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300"
+            >
+              Blog
+            </a>
+            <a
               href="/politica-de-privacidad"
               className="min-h-11 inline-flex items-center text-xs text-white/75 underline-offset-4 hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300"
             >

@@ -6,7 +6,7 @@ import { ChevronDown } from "lucide-react";
 const faqs = [
   {
     q: "¿Cuánto cuesta una página web?",
-    a: "La Web Básica (1 a 3 páginas) cuesta $150.000 CLP. La Landing Page cuesta $250.000 y la Web Profesional $590.000. Los sistemas a medida parten desde $2.500.000 y las automatizaciones se cotizan según alcance.",
+    a: "La Web Básica (1 a 3 páginas) cuesta $150.000 CLP. La Landing Page cuesta $250.000 y la Web Profesional $590.000. Los sistemas a medida parten desde $2.500.000 y las automatizaciones se cotizan según alcance. Las tiendas online se cotizan según alcance.",
   },
   {
     q: "¿Los precios llevan IVA?",
@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto se demora?",
-    a: "Web Básica: 2–3 días hábiles. Landing Page: 3–5 días hábiles. Web Profesional: 1–2 semanas. Los sistemas y las automatizaciones dependen del alcance del proyecto.",
+    a: "Web Básica: 2–3 días hábiles. Landing Page: 3–5 días hábiles. Web Profesional: 1–2 semanas. Todos los plazos cuentan desde que recibo tus textos y fotos. Los sistemas y las automatizaciones dependen del alcance del proyecto.",
   },
   {
     q: "¿Cuál es la diferencia entre Web Básica y Landing Page?",
@@ -33,8 +33,20 @@ const faqs = [
     a: "Web Básica: 1 semana. Landing Page: 2 semanas. Web Profesional: 1 mes. Sistema / SaaS: 1 mes de soporte; luego, mantención mensual opcional.",
   },
   {
+    q: "¿Qué son las rondas de ajustes?",
+    a: "Son revisiones de cambios sobre el trabajo entregado (textos, colores, orden). Cada plan incluye un número definido: Web Básica 1, Landing Page 2 y Web Profesional 3.",
+  },
+  {
+    q: "¿Y si necesito cambios después de la etapa de cambios gratis?",
+    a: "Se ve de acuerdo con el tipo de cambio que necesites, porque varía mucho: no es lo mismo cambiar un texto que agregar una página nueva. Escríbeme y te cotizo.",
+  },
+  {
+    q: "¿Cuánto cuesta una tienda online?",
+    a: "Depende del alcance: cantidad de productos, medios de pago y envíos. El hosting de una tienda se cotiza aparte. Cuéntame tu caso y te hago una propuesta.",
+  },
+  {
     q: "¿Qué pasa con el dominio, el hosting y la mantención?",
-    a: "El primer año de dominio .cl y hosting está incluido en los planes web. Desde el segundo año, la renovación de dominio y hosting cuesta $50.000 al año e incluye mantener el sitio publicado y revisar que siga funcionando.",
+    a: "El primer año de dominio .cl y hosting está incluido en los planes web. Desde el segundo año, la renovación de dominio y hosting cuesta $50.000 al año e incluye mantener el sitio publicado y revisar que siga funcionando. El hosting de las tiendas online se cotiza aparte.",
   },
   {
     q: "¿El código del proyecto es mío?",
