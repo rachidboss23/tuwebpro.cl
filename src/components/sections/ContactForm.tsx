@@ -279,6 +279,18 @@ export default function ContactForm() {
             </a>
           </p>
 
+          <p className="text-center text-xs text-white/60">
+            También puedes ver nuestros trabajos en Instagram{" "}
+            <a
+              href={siteConfig.socialLinks.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300"
+            >
+              @tuwebpro.cl
+            </a>
+          </p>
+
           <p
             role="status"
             aria-live="polite"

@@ -36,6 +36,7 @@ const structuredData = {
     siteConfig.socialLinks.linkedin,
     siteConfig.socialLinks.github,
     siteConfig.socialLinks.whatsapp,
+    siteConfig.socialLinks.instagram,
   ],
 };
 

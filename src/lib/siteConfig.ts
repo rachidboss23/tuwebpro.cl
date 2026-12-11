@@ -8,5 +8,6 @@ export const siteConfig = {
     linkedin: "https://www.linkedin.com/in/rachid-boss-ibarra/",
     github: "https://github.com/rachidboss23",
     whatsapp: "https://wa.me/56987257444",
+    instagram: "https://www.instagram.com/tuwebpro.cl/",
   },
 } as const;

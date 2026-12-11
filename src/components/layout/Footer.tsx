@@ -1,13 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import { Github, Linkedin, Mail, MessageSquare, Star } from "lucide-react";
+import { Github, Instagram, Linkedin, Mail, MessageSquare, Star } from "lucide-react";
 import { GOOGLE_REVIEW_URL, trackReviewClick } from "@/lib/reviews";
 import { siteConfig } from "@/lib/siteConfig";
 
 const socials = [
   { icon: Github, label: "GitHub", href: siteConfig.socialLinks.github },
   { icon: Linkedin, label: "LinkedIn", href: siteConfig.socialLinks.linkedin },
+  { icon: Instagram, label: "Instagram", href: siteConfig.socialLinks.instagram },
   { icon: MessageSquare, label: "WhatsApp", href: siteConfig.socialLinks.whatsapp },
   { icon: Mail, label: "Email", href: siteConfig.email },
 ];

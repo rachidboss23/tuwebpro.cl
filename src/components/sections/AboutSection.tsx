@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, MessageSquare } from "lucide-react";
+import { Github, Instagram, Linkedin, Mail, MessageSquare } from "lucide-react";
 import Image from "next/image";
 import { siteConfig } from "@/lib/siteConfig";
 import { projects } from "@/lib/projects";
@@ -54,6 +54,12 @@ const links = [
     href: siteConfig.socialLinks.linkedin,
     icon: Linkedin,
     variant: "blue",
+  },
+  {
+    label: "Instagram",
+    href: siteConfig.socialLinks.instagram,
+    icon: Instagram,
+    variant: "default",
   },
   {
     label: "GitHub",
