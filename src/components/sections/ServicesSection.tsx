@@ -49,8 +49,8 @@ const packages: ServicePackage[] = [
         icon: Globe,
         title: "Desarrollo Web",
         description:
-          "Sitios rápidos, que se ven bien en el celular y se encuentran en Google, con formulario de contacto y WhatsApp. También sitios corporativos y tiendas online con WordPress y WooCommerce.",
-        tags: ["Next.js", "React", "TypeScript", "WordPress", "WooCommerce"],
+          "Sitios rápidos, que se ven bien en el celular y se encuentran en Google, con formulario de contacto y WhatsApp. También sitios corporativos y tiendas online.",
+        tags: ["Next.js", "React", "TypeScript"],
       },
     ],
   },
@@ -137,56 +137,22 @@ const packages: ServicePackage[] = [
   },
 ];
 
+const flows = {
+  web: ["Visita", "Contacto", "Cliente"],
+  chat: ["Mensaje", "Regla", "Respuesta"],
+  app: ["Datos", "Sistema", "Reporte"],
+};
+
 function PackageArt({ kind, color }: { kind: ServicePackage["art"]; color: string }) {
-  const common = "h-[124px] w-[170px] transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none";
-  if (kind === "web") {
-    return (
-      <svg viewBox="0 0 60 44" className={common} aria-hidden="true">
-        <rect x="2" y="3" width="56" height="38" rx="5" fill="#0b1220" stroke="#60a5fa" strokeWidth="1.2" />
-        <path d="M2 12h56" stroke="#60a5fa" strokeWidth="1.2" />
-        <circle cx="8" cy="7.5" r="1.4" fill="#60a5fa" />
-        <circle cx="13" cy="7.5" r="1.4" fill="#60a5fa" />
-        <rect x="8" y="17" width="30" height="4" rx="2" fill="#fff" />
-        <rect x="8" y="24" width="22" height="3" rx="1.5" fill="#fff" opacity=".4" />
-        <rect x="8" y="31" width="18" height="6" rx="3" fill="#22d3ee" />
-        <rect x="42" y="17" width="12" height="20" rx="3" fill="#60a5fa" opacity=".25" />
-      </svg>
-    );
-  }
-  if (kind === "chat") {
-    return (
-      <svg viewBox="0 0 60 44" className={common} aria-hidden="true">
-        <rect x="2" y="3" width="36" height="14" rx="7" fill="#fff" opacity=".14" />
-        <rect x="9" y="8" width="22" height="3" rx="1.5" fill="#fff" opacity=".7" />
-        <rect x="22" y="20" width="36" height="14" rx="7" fill={color} />
-        <rect x="29" y="25" width="22" height="3" rx="1.5" fill="#06222a" />
-        {[8, 15, 22].map((cx, i) => (
-          <circle
-            key={cx}
-            cx={cx}
-            cy="40"
-            r="2"
-            fill={color}
-            className="animate-pulse motion-reduce:animate-none"
-            style={{ animationDelay: `${i * 200}ms` }}
-          />
-        ))}
-      </svg>
-    );
-  }
   return (
-    <svg viewBox="0 0 60 44" className={common} aria-hidden="true">
-      <rect x="2" y="3" width="56" height="38" rx="5" fill="#0b1220" stroke="#a78bfa" strokeWidth="1.2" />
-      <rect x="7" y="9" width="46" height="7" rx="2.5" fill="#a78bfa" opacity=".28" />
-      <circle cx="12" cy="12.5" r="2.2" fill="#34d399" />
-      <rect x="18" y="11" width="22" height="3" rx="1.5" fill="#fff" />
-      <rect x="7" y="19" width="46" height="7" rx="2.5" fill="#fff" opacity=".1" />
-      <circle cx="12" cy="22.5" r="2.2" fill="#fbbf24" />
-      <rect x="18" y="21" width="18" height="3" rx="1.5" fill="#fff" opacity=".7" />
-      <rect x="7" y="29" width="46" height="7" rx="2.5" fill="#fff" opacity=".1" />
-      <circle cx="12" cy="32.5" r="2.2" fill="#60a5fa" />
-      <rect x="18" y="31" width="26" height="3" rx="1.5" fill="#fff" opacity=".7" />
-    </svg>
+    <div className="flex items-center gap-2 text-xs font-semibold text-white/85" aria-hidden="true">
+      {flows[kind].map((step, i) => (
+        <span key={step} className="flex items-center gap-2">
+          {i > 0 && <span className="h-px w-4" style={{ background: color }} />}
+          <span className="rounded-md border bg-black/30 px-2.5 py-2" style={{ borderColor: color }}>{step}</span>
+        </span>
+      ))}
+    </div>
   );
 }
 
@@ -223,11 +189,11 @@ export default function ServicesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.45, delay: packageIndex * 0.08 }}
-              style={{ "--c": pkg.color } as CSSProperties}
-              className="group flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.05] to-white/[0.015] transition-shadow duration-300 hover:shadow-[0_24px_60px_-24px_var(--c)] motion-reduce:transition-none"
+              style={{ "--c": pkg.color, borderColor: `${pkg.color}80`, borderTopColor: pkg.color } as CSSProperties}
+              className="group flex flex-col overflow-hidden rounded-3xl border border-t-4 bg-gradient-to-b from-white/[0.05] to-white/[0.015] transition-shadow duration-300 hover:shadow-[0_24px_60px_-24px_var(--c)] motion-reduce:transition-none"
             >
               <div
-                className="hidden h-[150px] items-center justify-center border-b border-white/10 md:flex"
+                className="hidden h-[96px] items-center justify-center border-b border-white/10 md:flex"
                 style={{
                   background: `radial-gradient(70% 90% at 50% 0, ${pkg.color}4d, transparent 75%), ${pkg.color}14`,
                 }}
@@ -236,7 +202,7 @@ export default function ServicesSection() {
               </div>
 
               <div className="flex flex-1 flex-col p-5 sm:p-6">
-                <h3 className="mb-2 text-2xl font-bold text-white">{pkg.name}</h3>
+                <h3 className="mb-2 text-2xl font-bold" style={{ color: `color-mix(in srgb, ${pkg.color} 55%, white)` }}>{pkg.name}</h3>
                 <p className="mb-3 text-sm leading-relaxed text-white/80">{pkg.summary}</p>
                 <p
                   className="mb-5 border-l-[3px] py-0.5 pl-3 text-sm font-semibold text-cyan-100"

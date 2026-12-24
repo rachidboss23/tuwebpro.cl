@@ -107,7 +107,7 @@ export default function ProblemsSection() {
               </p>
               <Button asChild size="lg" variant="glow">
                 <a href="#contacto">
-                  Pide tu diagnóstico gratis
+                  Diagnóstico gratis
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </a>
               </Button>
@@ -126,7 +126,7 @@ export default function ProblemsSection() {
               <div>
                 <p className="text-sm font-bold leading-tight text-white">TuWebPro</p>
                 <p className="text-xs text-emerald-300">
-                  Cuéntame tu caso
+                  Diagnóstico gratis
                 </p>
               </div>
             </div>
@@ -176,7 +176,7 @@ export default function ProblemsSection() {
                     </p>
                   </div>
                   <Button asChild variant="glow" size="sm" className="touch-target-44 mt-3 w-full md:w-auto">
-                    <a href="#contacto">Cuéntame tu caso</a>
+                    <a href="#contacto">Diagnóstico gratis</a>
                   </Button>
                 </div>
               )}
@@ -214,7 +214,7 @@ export default function ProblemsSection() {
           </p>
           <Button asChild size="lg" variant="glow">
             <a href="#contacto">
-              Pide tu diagnóstico gratis
+              Diagnóstico gratis
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </Button>

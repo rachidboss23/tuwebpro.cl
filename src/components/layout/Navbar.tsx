@@ -13,7 +13,7 @@ const navLinks = [
   { label: "Precios", href: "#precios", cta: false },
   { label: "Proceso", href: "#proceso", cta: false },
   { label: "Sobre mí", href: "#nosotros", cta: false },
-  { label: "Contactar", href: "#contacto", cta: true },
+  { label: "Diagnóstico gratis", href: "#contacto", cta: true },
 ];
 
 export default function Navbar({ homePath = "" }: { homePath?: "" | "/" }) {
@@ -64,7 +64,7 @@ export default function Navbar({ homePath = "" }: { homePath?: "" | "/" }) {
                 width={640}
                 height={156}
                 sizes="(max-width: 767px) 148px, 164px"
-                className="h-9 w-auto object-contain md:h-10"
+                className="h-7 w-auto object-contain min-[360px]:h-9 md:h-10"
                 priority
               />
             </Link>
@@ -83,10 +83,18 @@ export default function Navbar({ homePath = "" }: { homePath?: "" | "/" }) {
                 href={`${homePath}#contacto`}
                 className="ml-2 inline-flex min-h-11 items-center rounded-lg bg-gradient-to-r from-blue-600 to-violet-600 px-4 text-xs font-medium text-white shadow-lg shadow-blue-500/20 transition-all hover:from-blue-700 hover:to-violet-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300 xl:text-sm"
               >
-                Contactar
+                Diagnóstico gratis
               </a>
             </nav>
 
+            <div className="flex items-center gap-1 lg:hidden">
+            <a
+              href={`${homePath}#contacto`}
+              onClick={closeMenu}
+              className="inline-flex min-h-11 items-center whitespace-nowrap rounded-lg bg-gradient-to-r from-blue-600 to-violet-600 px-3 text-xs font-medium text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300"
+            >
+              Diagnóstico gratis
+            </a>
             <button
               type="button"
               className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg text-white/80 transition-colors hover:bg-white/[0.08] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 lg:hidden"
@@ -97,6 +105,7 @@ export default function Navbar({ homePath = "" }: { homePath?: "" | "/" }) {
             >
               {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
+            </div>
           </div>
         </div>
       </motion.header>

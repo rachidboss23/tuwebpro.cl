@@ -37,10 +37,10 @@ function OrderMini() {
           </span>
         ))}
       </div>
-      {[70, 45].map((width, index) => (
-        <div key={width} className="flex h-[30px] items-center gap-2 rounded-lg bg-white/[0.07] px-2.5">
-          <span className={`h-[7px] w-[7px] rounded-full ${index === 0 ? "bg-blue-400" : "bg-amber-400"}`} />
-          <span className="h-[5px] rounded-full bg-white/30" style={{ width: `${width}%` }} />
+      {["Toyota Yaris: cambio de frenos", "Kia Rio: mantención 20.000 km"].map((text, index) => (
+        <div key={text} className="flex min-h-[30px] items-center gap-2 rounded-lg bg-white/[0.07] px-2.5 py-1 text-xs text-white/80">
+          <span className={`h-[7px] w-[7px] shrink-0 rounded-full ${index === 0 ? "bg-blue-400" : "bg-amber-400"}`} />
+          {text}
         </div>
       ))}
     </>
@@ -89,7 +89,7 @@ function StockMini() {
             />
           </div>
           {row.low && (
-            <em className="animate-pulse rounded-full bg-orange-400/15 px-2 py-0.5 text-[11px] font-bold not-italic text-orange-300 motion-reduce:animate-none">
+            <em className="rounded-full bg-orange-400/15 px-2 py-0.5 text-[11px] font-bold not-italic text-orange-300 motion-reduce:animate-none">
               Reponer
             </em>
           )}
@@ -193,7 +193,7 @@ export default function UseCasesSection() {
           </p>
           <Button asChild variant="outline" size="lg">
             <a href="#contacto">
-              Hablemos de tu proyecto
+              Diagnóstico gratis
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </Button>

@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import { ArrowRight, Check, Clock, Code2, LayoutDashboard, Workflow } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import HeroPanel from "@/components/sections/HeroPanel";
-import StackMarquee from "@/components/sections/StackMarquee";
 import Image from "next/image";
 import { siteConfig } from "@/lib/siteConfig";
 
@@ -128,8 +127,8 @@ export default function HeroSection() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-[15px] sm:text-lg text-white/70 leading-relaxed mb-5 sm:mb-6 max-w-xl"
             >
-              Sistemas y automatizaciones para que tu empresa trabaje con más orden y menos
-              tareas repetitivas.
+              Páginas web desde $150.000, automatizaciones y sistemas a medida para que tu
+              empresa trabaje con más orden.
             </motion.p>
 
             <ul className="hidden md:grid gap-3 mb-7 md:grid-cols-3">
@@ -166,7 +165,7 @@ export default function HeroSection() {
                   className="group w-full max-w-full whitespace-normal px-4 text-center leading-snug sm:w-auto sm:whitespace-nowrap sm:px-6"
                 >
                   <a href="#contacto">
-                    Pide tu diagnóstico gratis
+                    Diagnóstico gratis
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </a>
                 </Button>
@@ -237,11 +236,6 @@ export default function HeroSection() {
           {/* Móvil y tablet: panel de producto ilustrativo */}
           <HeroPanel />
         </div>
-      </div>
-
-      {/* Franja de tecnologías (solo escritorio) */}
-      <div className="absolute bottom-0 left-0 right-0 z-20 hidden lg:block">
-        <StackMarquee />
       </div>
 
       {/* Bottom fade (solo escritorio) */}

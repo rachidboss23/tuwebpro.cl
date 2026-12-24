@@ -6,7 +6,7 @@ import { ChevronDown } from "lucide-react";
 const faqs = [
   {
     q: "¿Cuánto cuesta una página web?",
-    a: "La Web Básica (1 a 3 páginas) cuesta $150.000 CLP. La Landing Page cuesta $250.000 y la Web Profesional $590.000. Los sistemas a medida parten desde $2.500.000 y las automatizaciones se cotizan según alcance. Las tiendas online se cotizan según alcance.",
+    a: "La Web Básica (1 a 3 páginas) cuesta $150.000 CLP. La Landing Page cuesta $250.000 y la Web Profesional $590.000. Los sistemas a medida parten desde $2.500.000 y las automatizaciones parten desde $90.000. Las tiendas online se cotizan según alcance.",
   },
   {
     q: "¿Los precios llevan IVA?",
@@ -56,10 +56,15 @@ const faqs = [
     q: "¿Cómo empiezo?",
     a: "Cuéntame qué necesitas por el formulario o por WhatsApp. Respondo en menos de 24 horas con una propuesta clara y sin costo.",
   },
+  {
+    q: "¿Puedo sumar extras a mi plan?",
+    a: "Sí. Los extras tienen precio de referencia en la sección de precios y el alcance se confirma por escrito antes del anticipo.",
+  },
 ];
 
 export default function FaqSection() {
   const [openItems, setOpenItems] = useState<Set<string>>(() => new Set());
+  const [all, setAll] = useState(false);
 
   return (
     <section id="preguntas" className="relative overflow-hidden py-12 sm:py-24">
@@ -70,7 +75,7 @@ export default function FaqSection() {
         </header>
 
         <div className="space-y-3">
-          {faqs.map((item) => (
+          {faqs.slice(0, all ? faqs.length : 6).map((item) => (
             <details
               key={item.q}
               open={openItems.has(item.q)}
@@ -100,6 +105,11 @@ export default function FaqSection() {
               </p>
             </details>
           ))}
+        </div>
+        <div className="mt-4 text-center">
+          <button type="button" onClick={() => setAll(!all)} className="min-h-11 text-sm font-semibold text-cyan-200 underline underline-offset-4">
+            {all ? "Ver menos" : "Ver todas las preguntas"}
+          </button>
         </div>
       </div>
     </section>

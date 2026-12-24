@@ -192,14 +192,15 @@ export default function AboutSection() {
           </MobileCollapse>
 
           {/* Links */}
-          <div className="flex flex-wrap gap-3 mb-6">
+          <div className="flex gap-2 sm:flex-wrap sm:gap-3 mb-6">
             {links.map(({ label, href, icon: Icon, variant }) => (
               <a
                 key={label}
+                aria-label={label}
                 href={href}
                 target={href.startsWith("mailto:") ? undefined : "_blank"}
                 rel={href.startsWith("mailto:") ? undefined : "noopener noreferrer"}
-                className={`inline-flex min-h-11 items-center gap-2 px-4 py-2.5 rounded-xl border text-xs font-medium transition-all duration-200 hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300 ${
+                className={`inline-flex min-h-11 items-center justify-center gap-2 flex-1 sm:flex-none sm:px-4 py-2.5 rounded-xl border text-xs font-medium transition-all duration-200 hover:scale-[1.02] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300 ${
                   variant === "blue"
                     ? "border-blue-500/30 bg-blue-500/10 text-blue-400 hover:bg-blue-500/15"
                     : variant === "green"
@@ -207,8 +208,8 @@ export default function AboutSection() {
                     : "border-white/10 bg-white/[0.04] text-white/75 hover:text-white/80 hover:bg-white/[0.07]"
                 }`}
               >
-                <Icon className="w-3.5 h-3.5" />
-                {label}
+                <Icon className="w-4 h-4 sm:w-3.5 sm:h-3.5" />
+                <span className="hidden sm:inline">{label}</span>
               </a>
             ))}
           </div>

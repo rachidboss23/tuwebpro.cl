@@ -299,7 +299,7 @@ export default function PortfolioSection() {
           </p>
           <Button asChild variant="glow" size="lg">
             <a href="#contacto">
-              Cuéntame tu caso
+              Diagnóstico gratis
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </Button>

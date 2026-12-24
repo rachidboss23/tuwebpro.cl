@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { Check } from "lucide-react";
-import StackMarquee from "@/components/sections/StackMarquee";
 
 const kpis = [
   { label: "Consultas", value: "24", delta: "+12%", path: "M0 16C10 14 14 17 24 11S40 12 48 7 66 9 80 2" },
@@ -135,7 +134,6 @@ export default function HeroPanel() {
         </div>
       </div>
 
-      <StackMarquee className="-mx-4 sm:-mx-6" />
       <p className="hp-note">Panel de ejemplo con datos ilustrativos, no de un cliente.</p>
     </div>
   );
